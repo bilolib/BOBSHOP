@@ -608,3 +608,16 @@ Discover all my projects on my [Modrinth profile](https://modrinth.com/user/Bilo
 <p align="center">
   Developed by <a href="https://github.com/bilolib">BiloliB</a>
 </p>
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**.
+
+- Free for personal and commercial use.
+- Modification and redistribution are permitted.
+- Copyright and license notices must be preserved.
+- Third-party content remains subject to its respective licenses.
+
+© 2025-2026 BiloliB
