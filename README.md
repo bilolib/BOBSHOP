@@ -1,5 +1,8 @@
+<div align="center">
 
-# BOBSHOP
+<p align="center">
+  <img src="https://cdn.modrinth.com/data/cached_images/fd977f8c7c72708c2b28de4e0c14262f98ee784a.png" alt="BobShop" width="400">
+</p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Source-black?logo=github)](https://github.com/bilolib/BOBSHOP)
 [![License](https://img.shields.io/badge/License-MIT--NC-blue?logo=opensourceinitiative)](https://github.com/bilolib/BOBSHOP/blob/main/LICENSE.md)
@@ -35,10 +38,6 @@
 - 🪙 Permission-based tax discounts (e.g. VIP players pay less tax)
 - 🚫 Protection: shops cannot be destroyed or modified without proper permissions
 - ✨ Built-in hologram system (no need for any external hologram plugin)
-
-## Build with Maven
-
-With JDK 25 and Maven 3.9 or newer, run `mvn clean package` in the project directory. The installable plugin is `target/BOBShop.jar`.
 
 # How to Install
 
@@ -108,7 +107,7 @@ More detailed and customizable permission nodes will be added in future updates.
 <table>
   <tr>
     <td>
-      <img src="https://cdn.modrinth.com/data/cached_images/feb52c856eff98f691708046c1c4528041421ddc.gif" width="300px" alt="BOBShop Settings Menu GIF">
+      <img src="https://cdn.modrinth.com/data/cached_images/feb52c856eff98f691708046c1c4528041421ddc.gif" width="700px" alt="BOBShop Settings Menu GIF">
     </td>
     <td style="vertical-align: top; padding-left: 15px;">
       <h3>BOBShop Settings Menu</h3>
@@ -127,7 +126,7 @@ More detailed and customizable permission nodes will be added in future updates.
 <table>
   <tr>
     <td>
-      <img src="https://cdn.modrinth.com/data/cached_images/0ac75916a521c799fee5077c2d8405cc555d3dcc.gif" width="300px" alt="Market Menu GIF">
+      <img src="https://cdn.modrinth.com/data/cached_images/0ac75916a521c799fee5077c2d8405cc555d3dcc.gif" width="900px" alt="Market Menu GIF">
     </td>
     <td style="vertical-align: top; padding-left: 15px;">
       <h3>Market Menu</h3>
@@ -146,7 +145,7 @@ More detailed and customizable permission nodes will be added in future updates.
 <table>
   <tr>
     <td>
-      <img src="https://cdn.modrinth.com/data/cached_images/c5ff18b7fb4e5e04ab91ec1a75302e16c8838901.gif" width="300px" alt="Admin Menu GIF">
+      <img src="https://cdn.modrinth.com/data/cached_images/c5ff18b7fb4e5e04ab91ec1a75302e16c8838901.gif" width="900px" alt="Admin Menu GIF">
     </td>
     <td style="vertical-align: top; padding-left: 15px;">
       <h3>Admin Menu</h3>
@@ -187,6 +186,6 @@ I’d really appreciate your feedback—if you encounter any issues, please let 
 - Easy to use for both players and admins  
 
 
-## Stability Update 26.1.2
 
-See [STABILITY-UPDATE-TR.md](STABILITY-UPDATE-TR.md) for migration, build instructions, changes and testing limitations.
+
+
