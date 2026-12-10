@@ -1,0 +1,28 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Build outputs
+out/
+build/
+
+# Test servers
+server/
+run/
+logs/
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.local
