@@ -120,7 +120,7 @@ These safeguards are designed to improve transaction reliability. Complete explo
 | Requirement | Details |
 | --- | --- |
 | Server Software | Paper |
-| Minecraft | 26.1.2 — current source build target |
+| Minecraft | 26.x — current source build target |
 | Java | 25 |
 | Vault | Required |
 | Economy Provider | Required |
