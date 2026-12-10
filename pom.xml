@@ -12,12 +12,9 @@
     <kotlin.version>2.3.0</kotlin.version>
   </properties>
 
- <repository>
-    <id>bundled-vault</id>
-    <url>file:${project.basedir}/vendor</url>
-    <snapshots>
-        <enabled>false</enabled>
-    </snapshots>
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
 </repository>
       <id>central</id>
       <url>https://repo.maven.apache.org/maven2</url>
