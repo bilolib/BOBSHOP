@@ -22,7 +22,7 @@
     <img src="https://img.shields.io/badge/GitHub-Source-black?logo=github" alt="GitHub">
   </a>
   <a href="https://github.com/bilolib/BOBSHOP/blob/main/LICENSE.md">
-    <img src="https://img.shields.io/badge/License-Non--Commercial-blue" alt="License">
+    <img src="https://img.shields.io/badge/License-MIT-blue" alt="License">
   </a>
   <a href="https://papermc.io/">
     <img src="https://img.shields.io/badge/Platform-Paper-blue" alt="Paper">
