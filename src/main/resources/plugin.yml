@@ -1,0 +1,24 @@
+name: bobshop
+version: '26.1.2'
+main: com.bilolib.bobshop.BOBShop
+api-version: '26.1.2'
+depend: [Vault]
+commands:
+  bobshop:
+    description: BOBShop menüsü veya reload
+    usage: /bobshop [reload]
+    permission: bobshop.admin
+    permission-message: "&cYou do not have permission to use this command!"
+permissions:
+  bobshop.admin:
+    description: Manage all shops and plugin settings
+    default: op
+    children:
+      bobshop.create: true
+      bobshop.trade: true
+  bobshop.create:
+    description: Create a player shop
+    default: true
+  bobshop.trade:
+    description: Buy from and sell to shops
+    default: true

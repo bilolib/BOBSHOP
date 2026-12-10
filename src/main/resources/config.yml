@@ -1,0 +1,45 @@
+# -------------------------------
+# BobShop Plugin Configuration
+# -------------------------------
+
+# Language settings (must match a file in the /lang/ folder, e.g., en.yml, tr.yml)
+language: en
+
+# Default sign type for shop creation
+sign: OAK_WALL_SIGN
+
+# Default price for creating a shop
+shop-price: 10
+shop-limit: 5
+# -------------------------------
+# Hologram Settings
+# -------------------------------
+holo-description:
+  maxlinechars: 12   # Maximum number of characters allowed per line
+  maxlines: 3        # Maximum number of lines for the description
+  maxchars: 30       # Maximum total number of characters for the whole description
+  linespacing: 0.22  # Vertical spacing: used for both line spacing AND the gap above the item
+  enabled: true      # Whether the description hologram is enabled
+
+hologram: true
+
+# -------------------------------
+# Backup Settings
+# -------------------------------
+
+# Enable automatic database backups? (true = enabled, false = disabled)
+backups: true
+backup-interval: 30  # How often backups should be created (in minutes)
+keep: 5
+
+# Stability update
+trade:
+  max-items: 2304
+  max-unit-price: 1000000000.0
+  max-distance: 8.0
+  timeout-seconds: 15
+protection:
+  # Newly placed chests are tagged with their owner's UUID. Old untagged chests
+  # must be replaced by their owner, or an admin must create the shop for themselves.
+  require-owned-chest: true
+  creation-timeout-seconds: 30
