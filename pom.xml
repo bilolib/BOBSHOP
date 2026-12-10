@@ -32,12 +32,12 @@
       <version>26.1.2.build.74-stable</version>
       <scope>provided</scope>
     </dependency>
-    <dependency>
-      <groupId>net.milkbowl.vault</groupId>
-      <artifactId>Vault</artifactId>
-      <version>1.7.3-b131</version>
-      <scope>provided</scope>
-    </dependency>
+<dependency>
+    <groupId>com.github.MilkBowl</groupId>
+    <artifactId>VaultAPI</artifactId>
+    <version>1.7</version>
+    <scope>provided</scope>
+</dependency>
     <dependency>
       <groupId>org.jetbrains.kotlin</groupId>
       <artifactId>kotlin-stdlib-jdk8</artifactId>
