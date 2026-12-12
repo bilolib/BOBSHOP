@@ -2,7 +2,18 @@
   <img src="https://cdn.modrinth.com/data/cached_images/fd977f8c7c72708c2b28de4e0c14262f98ee784a.png" alt="BOBSHOP" width="400">
 </p>
 
-<h1 align="center">BOBSHOP — Player Shop & Economy System</h1>
+<p align="center">
+  <a href="https://github.com/bilolib/BOBSHOP">
+    <img src="https://img.shields.io/badge/GitHub-Source-black?logo=github" alt="GitHub">
+  </a>
+  <a href="https://github.com/bilolib/BOBSHOP/blob/main/LICENSE.md">
+    <img src="https://img.shields.io/badge/License-MIT-blue" alt="License">
+  </a>
+  <a href="https://papermc.io/">
+    <img src="https://img.shields.io/badge/Platform-Paper-blue" alt="Paper">
+  </a>
+  <img src="https://img.shields.io/badge/Java-25-orange" alt="Java 25">
+</p>
 
 <p align="center">
   <strong>Create. Trade. Grow.</strong>
@@ -17,18 +28,6 @@
   <em>Free • GUI-Based • Customizable • Vault Economy</em>
 </p>
 
-<p align="center">
-  <a href="https://github.com/bilolib/BOBSHOP">
-    <img src="https://img.shields.io/badge/GitHub-Source-black?logo=github" alt="GitHub">
-  </a>
-  <a href="https://github.com/bilolib/BOBSHOP/blob/main/LICENSE.md">
-    <img src="https://img.shields.io/badge/License-MIT-blue" alt="License">
-  </a>
-  <a href="https://papermc.io/">
-    <img src="https://img.shields.io/badge/Platform-Paper-blue" alt="Paper">
-  </a>
-  <img src="https://img.shields.io/badge/Java-25-orange" alt="Java 25">
-</p>
 
 <p align="center">
   <a href="https://modrinth.com/plugin/bobshop/versions">Downloads</a> •
@@ -120,7 +119,7 @@ These safeguards are designed to improve transaction reliability. Complete explo
 | Requirement | Details |
 | --- | --- |
 | Server Software | Paper |
-| Minecraft | 26.x — current source build target |
+| Minecraft | 26.1.2 — current source build target |
 | Java | 25 |
 | Vault | Required |
 | Economy Provider | Required |
@@ -608,16 +607,3 @@ Discover all my projects on my [Modrinth profile](https://modrinth.com/user/Bilo
 <p align="center">
   Developed by <a href="https://github.com/bilolib">BiloliB</a>
 </p>
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
-- Free for personal and commercial use.
-- Modification and redistribution are permitted.
-- Copyright and license notices must be preserved.
-- Third-party content remains subject to its respective licenses.
-
-© 2025-2026 BiloliB
